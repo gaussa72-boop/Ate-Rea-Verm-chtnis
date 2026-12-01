@@ -84,3 +84,23 @@ Neue A4-Ausgaben dieses Laufs, erstellt und anhand von Seitenzahl, Textauslesbar
 Referenzdokumente, keine Blogbeiträge:
 - `Ate_Rea_Gesamtchat_Dossier_2026-12-01.pdf` — 40 Seiten; Gesprächs- und Quellenarchiv.
 - `Roman_erstellen_Systemaudit_und_Aenderungsbericht_2026-12-01_v2.pdf` — 4 Seiten; historischer Systemstatusbericht, durch den obigen Render-Nachtrag aktualisiert.
+
+
+### Deployment-Nachtrag nach den redaktionellen Commits – 1. Dezember 2026, 11:18 UTC
+
+Die vier Commits dieses Laufs wurden von Render automatisch erkannt. Die nachfolgenden Deployments endeten jeweils mit Status `live`; Auto-Deploy blieb aktiviert und es wurden keine manuellen Deploys ausgelöst.
+
+| Ziel | Commit | Render-Deploy | Status |
+|---|---|---|---|
+| Ate Rea Vermächtnis | `6810da890559ad67dfa8dd76c195234e59d29b26` | `dep-dc7aov8ae00c73avdsbg` | **live** |
+| Cosmican / ULTIMA Central | `c22620c684fdaeef9516a78641cb8f50241ed128` | `dep-dc7ap9qjnfac739mmafg` | **live** |
+| Technologisierte Einheit | `cd3032a4ae0ee3e9ff8b03359a8e849f90329f13` | `dep-dc7apjutlv9c73fa7b90` | **live** |
+| Meta-Wissenschaftsforum | `ec762cb7a3bc3626115488dcb3543d252f5e6898` | `dep-dc7apt2jnfac739mnbq0` | **live** |
+
+Live-URLs der neuen Seiten:
+- https://ate-rea-vermachtnis.onrender.com/geschichten/2026-12-01-die-kartothek-vor-dem-ersten-rand.html
+- https://ultima-central-45ne.onrender.com/cosmican/journal/2026-12-01-ate-rea-die-kartothek-vor-dem-ersten-rand.html
+- https://technologisierte-einheit.onrender.com/journal/2026-12-01-quantenformel-hcms-prototyp.html
+- https://meta-wissenschaftsforum.onrender.com/dysfluktation-als-rechenmodell.html
+
+**Prüfgrenze:** Render meldete die Deployments als `live`. Der externe Webzugriff konnte die öffentlichen HTML-Seiten in diesem Lauf nicht unabhängig abrufen. Daher ist der Render-Deploystatus bestätigt; ein separater HTTP-Inhaltsabruf bleibt offen.
