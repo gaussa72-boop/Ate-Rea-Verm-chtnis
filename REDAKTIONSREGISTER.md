@@ -92,10 +92,10 @@ Die vier Commits dieses Laufs wurden von Render automatisch erkannt. Die nachfol
 
 | Ziel | Commit | Render-Deploy | Status |
 |---|---|---|---|
-| Ate Rea Vermächtnis | `6810da890559ad67dfa8dd76c195234e59d29b26` | `dep-dc7aov8ae00c73avdsbg` | **live** |
-| Cosmican / ULTIMA Central | `c22620c684fdaeef9516a78641cb8f50241ed128` | `dep-dc7ap9qjnfac739mmafg` | **live** |
-| Technologisierte Einheit | `cd3032a4ae0ee3e9ff8b03359a8e849f90329f13` | `dep-dc7apjutlv9c73fa7b90` | **live** |
-| Meta-Wissenschaftsforum | `ec762cb7a3bc3626115488dcb3543d252f5e6898` | `dep-dc7apt2jnfac739mnbq0` | **live** |
+| Ate Rea Vermächtnis | `6810da890559ad67dfa8dd76c195234e59d29b26` | `dep-dc7aov8ae00c73avdsbg` | Render-Deploy live; öffentliche HTTP-Prüfung ausstehend |
+| Cosmican / ULTIMA Central | `c22620c684fdaeef9516a78641cb8f50241ed128` | `dep-dc7ap9qjnfac739mmafg` | Render-Deploy live; öffentliche HTTP-Prüfung ausstehend |
+| Technologisierte Einheit | `cd3032a4ae0ee3e9ff8b03359a8e849f90329f13` | `dep-dc7apjutlv9c73fa7b90` | Render-Deploy live; öffentliche HTTP-Prüfung ausstehend |
+| Meta-Wissenschaftsforum | `ec762cb7a3bc3626115488dcb3543d252f5e6898` | `dep-dc7apt2jnfac739mnbq0` | Render-Deploy live; öffentliche HTTP-Prüfung ausstehend |
 
 Live-URLs der neuen Seiten:
 - https://ate-rea-vermachtnis.onrender.com/geschichten/2026-12-01-die-kartothek-vor-dem-ersten-rand.html
@@ -104,3 +104,8 @@ Live-URLs der neuen Seiten:
 - https://meta-wissenschaftsforum.onrender.com/dysfluktation-als-rechenmodell.html
 
 **Prüfgrenze:** Render meldete die Deployments als `live`. Der externe Webzugriff konnte die öffentlichen HTML-Seiten in diesem Lauf nicht unabhängig abrufen. Daher ist der Render-Deploystatus bestätigt; ein separater HTTP-Inhaltsabruf bleibt offen.
+
+
+### Strenge Live-Kennzeichnung
+
+Die vier Render-Deployments wurden als `live` gemeldet. Die zusätzlichen öffentlichen HTTP-Aufrufe scheiterten in dieser Umgebung an der DNS-Auflösung der `onrender.com`-Hosts. Nach der festgelegten Veröffentlichungsregel lautet der belastbare Status daher **„Render-Deploy live; öffentliche HTTP-Inhaltsprüfung ausstehend“** und noch nicht „öffentlich live verifiziert“. Die Seiten und Indexeinträge sind in den jeweiligen `main`-Branches vorhanden; eine spätere erfolgreiche externe Abrufprüfung kann den Status präzisieren.
