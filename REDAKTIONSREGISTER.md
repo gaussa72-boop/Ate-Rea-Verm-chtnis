@@ -109,3 +109,44 @@ Live-URLs der neuen Seiten:
 ### Strenge Live-Kennzeichnung
 
 Die vier Render-Deployments wurden als `live` gemeldet. Die zusätzlichen öffentlichen HTTP-Aufrufe scheiterten in dieser Umgebung an der DNS-Auflösung der `onrender.com`-Hosts. Nach der festgelegten Veröffentlichungsregel lautet der belastbare Status daher **„Render-Deploy live; öffentliche HTTP-Inhaltsprüfung ausstehend“** und noch nicht „öffentlich live verifiziert“. Die Seiten und Indexeinträge sind in den jeweiligen `main`-Branches vorhanden; eine spätere erfolgreiche externe Abrufprüfung kann den Status präzisieren.
+
+
+## Inhalts- und Statusnachtrag – 1. Dezember 2026, 18:28 Uhr (Europe/Berlin)
+
+### Neue Beiträge des Abendlaufs
+
+| Datum / Uhrzeit | Quellprojekt / Ausgangsbezug | Genre | Ziel | Status | GitHub / Render-Nachweis |
+|---|---|---|---|---|---|
+| 01.12.2026 · 18:00 | Fortsetzung der zugänglichen Ate-Rea-Chroniken „Die Stadt, die dem Kontinent folgte“ und „Die Kartothek vor dem ersten Rand“; kein wörtlicher Originalchat | Fiktionale Abendchronik mit methodischer Randnotiz | Ate Rea Vermächtnis; Cosmican Journal, Reihe „Ate Rea – Spirituelle Chroniken“ | GitHub main vorhanden; Render-Deploy als live gemeldet; öffentliche HTTP-Inhaltsprüfung ausstehend | Ate Rea: Commit `6d33b35d029bf04c7e20be5517a4a72fe332b3d6`, Deploy `dep-dc7g443m8hqs73dgmiag`; `geschichten/2026-12-01-das-echo-unter-dem-stillen-meer.html`. Cosmican-Kopie: Commit `53e4eb9eeee3031406b118f890f07a7de7d58403`, Deploy `dep-dc7g458jo6nc73cjqmeg`; `cosmican/journal/2026-12-01-ate-rea-das-echo-unter-dem-stillen-meer.html`. |
+| 01.12.2026 · 18:00 | Charakterbezüge aus der Kartothek, der Abendchronik und dem CharacterVerse; kein wörtlicher Originalchat | Fiktionale Charakterchronik | Ate Rea CharacterVerse | GitHub main vorhanden; Render-Deploy als live gemeldet; öffentliche HTTP-Inhaltsprüfung ausstehend | Commit `4b6307e3995d25a79d03be5ab3b9294d5a09b5b3`, Deploy `dep-dc7g462vcj2c73fq4mr0`; `public/journal/2026-12-01-ilyra-und-die-vierte-markierung.html`. |
+| 01.12.2026 · 18:00 | Cosmican-Leitidee „Beyond the Ordinary“ und redaktionelle Vorgaben zu KI, Kunst, Herkunft, Zustimmung und Zugänglichkeit; kein wörtlicher Originalchat | Philosophisch-redaktioneller Essay, keine naturwissenschaftliche Leistungsbehauptung | Cosmican Lux Syndicate – Journal | GitHub main vorhanden; Render-Deploy als live gemeldet; öffentliche HTTP-Inhaltsprüfung ausstehend | Commit `53e4eb9eeee3031406b118f890f07a7de7d58403`, Deploy `dep-dc7g458jo6nc73cjqmeg`; `cosmican/journal/2026-12-01-die-leisen-bruecken-zwischen-kunst-und-technik.html`. |
+| 01.12.2026 · 18:00 | Zugängliche AIte-/Quantenformel-Projektunterlagen, insbesondere die Lebensblume-/Fibonacci-Visualisierung; Quelleninventar liegt im Repository | Technischer Architekturbeitrag; Graphmodell als prüfbarer Entwurf, keine Bewusstseins- oder Physikbehauptung | Technologisierte Einheit – Tagesjournal | GitHub main vorhanden; Render-Deploy als live gemeldet; öffentliche HTTP-Inhaltsprüfung ausstehend | Commit `42551e3988e74298b6817c2f0a0ce84d296080d0`, Deploy `dep-dc7g472jnfac7396nl10`; `journal/2026-12-01-3d-lebensblume-als-netzwerkgeometrie.html`. |
+
+### Archiv-, Index- und Readerprüfung
+
+- Für alle vier Abendbeiträge sind getrennte Ausgangsbezüge und redigierte Fassungen in den jeweiligen Repositories vorhanden: Ate Rea `archiv/quellen/` und `archiv/redaktion/`; CharacterVerse `archiv/quellen/` und `archiv/redaktion/`; Cosmican `cosmican/archiv/quellen/` und `cosmican/archiv/redaktion/`; Technologisierte Einheit `archiv/quellen/` und `archiv/redaktion/`.
+- Die vier zugehörigen Journal-/Chronikindizes enthalten die neuen Titel. Es war keine Indexkorrektur erforderlich.
+- 16 geprüfte HTML-Seiten des 01.12.2026 – vier Ate-Rea-Chroniken, vier Cosmican-Spiegelungen, zwei CharacterVerse-Chroniken, zwei Cosmican-Essays und vier Technologiebeiträge – enthalten jeweils genau eine passende Reader-Script-Einbindung vor `</body>`.
+- Alle vier gemeinsamen Reader-Dateien sind in main vorhanden. Geprüft wurden die Beschriftungen „Warme Frauenstimme“, „Warme Männerstimme“, „Vorlesen“, „Pause“ und „Stopp“, die Browser-Speech-Synthesis-Logik sowie die manuelle Auswahl verfügbarer deutscher Systemstimmen. Die tatsächliche Stimmenverfügbarkeit bleibt geräteabhängig.
+- Keine doppelten Player oder zusätzlichen Script-Einbindungen wurden erzeugt.
+
+### A4-PDFs – Abendbeiträge, erstellt und geprüft
+
+Die folgenden Dateien wurden als separate Gesprächsdateien erstellt. Seitenmaß A4, Seitenzahl und auslesbarer Text wurden technisch geprüft; die Dateien sind nicht als Binärdateien in GitHub committed:
+
+- `2026-12-01_ate-rea_das-echo-unter-dem-stillen-meer_A4.pdf` — 4 Seiten.
+- `2026-12-01_characterverse_ilyra-und-die-vierte-markierung_A4.pdf` — 3 Seiten.
+- `2026-12-01_cosmican_die-leisen-bruecken-zwischen-kunst-und-technik_A4.pdf` — 3 Seiten.
+- `2026-12-01_technologisierte-einheit_3d-lebensblume-als-netzwerkgeometrie_A4.pdf` — 4 Seiten.
+
+### Render-Statuskorrektur – Quantenformel und ASTRALIS Ω
+
+Die älteren Statusangaben weiter oben bleiben als historische Momentaufnahmen erhalten. Die aktuelle Serviceabfrage vom 01.12.2026 ergab:
+
+- **Quantenformel-App:** Service `srv-db51pd7lot8c73ddn29g`, Repository `gaussa72-boop/Quantenformel`, Branch `main`, Auto-Deploy `yes`; jüngster abgefragter Deploy `dep-dc7fu5u8bjmc73dotpeg` = `live`. Die zuvor verzeichneten fehlgeschlagenen Deployments sind historische Einträge und wurden durch diesen späteren erfolgreichen Deploy überholt.
+- **ASTRALIS Ω:** Service `srv-dbrjfotg1s2s738m3rr0`, Repository `gaussa72-boop/Omega.Aurealis`, Branch `main`, Auto-Deploy `yes`; jüngster abgefragter Deploy `dep-dc775alg1s2s73b7kvfg` = `live`. Die frühere Angabe „nicht als live bestätigt“ ist durch den Render-Status überholt.
+- **Cosmican:** kein eigenständiger Render-Service; der Pfad `/cosmican/` liegt im statischen Repository `Unify-App`, Service `ultima-central-45ne`, Publish-Pfad `.`, Auto-Deploy `yes`. Der zugehörige Render-Deploy `dep-dc7g458jo6nc73cjqmeg` wird als `live` gemeldet.
+
+**Prüfgrenze:** Die vier aktuellen onrender.com-Seiten-URLs waren über den verfügbaren Webzugriff nicht abrufbar. Deshalb wird ausschließlich der Render-Deploystatus als `live` dokumentiert; eine unabhängige öffentliche HTTP-Inhaltsprüfung bleibt ausstehend. Auto-Deploy wurde nicht verändert, und es wurden keine manuellen Deploys ausgelöst.
+
+**Quellenumfang:** In diesem Lauf wurden die zugänglichen Repository-Dateien, Projektunterlagen und bereits vorhandenen Archive geprüft. Nicht zugängliche Projektchats wurden nicht als vollständig durchsucht ausgegeben.
