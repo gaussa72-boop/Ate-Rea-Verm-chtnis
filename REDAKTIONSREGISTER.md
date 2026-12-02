@@ -301,3 +301,34 @@ Die älteren Statusangaben weiter oben bleiben als historische Momentaufnahmen e
 - **Quantenformel:** Deployment `dep-dc8568qjnfac73bkjge0` für das aktualisierte Forschungsregister ist `live`.
 - **Öffentliche Inhaltsprüfung:** Die Seiten- und Reader-URLs konnten wegen DNS-Auflösungsfehlern in der aktuellen Laufumgebung nicht direkt per HTTP abgerufen werden. Render-Build/Deploy-Status ist verifiziert; öffentliche HTTP-Auslieferung bleibt ausdrücklich `nicht verifiziert`.
 - **Reader-Prüfung auf GitHub main:** Die drei neuen Ate-Rea-Seiten, die zwei neuen Cosmican-Seiten und der Meta-Wissenschaftsbeitrag enthalten jeweils genau eine gemeinsame Script-Einbindung.
+
+
+## 02.12.2026 · Xenthral – Die Sonne gehört allen
+
+- Titel: Die Sonne gehört allen – Die Befreiung von Xenthral
+- Quellprojekt: Ate Rea / Book of Light – Ursprungstext.
+- Ausgangstext: ATE_REA_Genesis_des_Lichtreiches.pdf, Seite 659, Text 300; zweite sehr ähnliche Fundstelle Seite 830, Text 447.
+- Genre: Spirituell-kosmische Science-Fantasy / Ursprungschronik.
+- Zielblogs: Ate Rea Vermächtnis; Cosmican Lux Syndicate – Reihe „Ate Rea – Spirituelle Chroniken“.
+- Redaktionelle Bearbeitung: Getrennte Rohtext-Transkription, redigierte Fassung und Quellenhinweis. Quantensphären und ihre Wirkungen ausdrücklich als Fiktion gekennzeichnet.
+- Dateien Ate Rea: archiv/rohtexte/2026-12-02-die-befreiung-von-xenthral.md; archiv/redaktion/2026-12-02-die-sonne-gehoert-allen-xenthral.md; archiv/quellen/2026-12-02-xenthral-ausgangsbezug.md; geschichten/2026-12-02-die-sonne-gehoert-allen-xenthral.html.
+- Dateien Cosmican: getrennte Rohtext-, Redaktions- und Quellenkopien unter cosmican/archiv/; Journal-Seite unter cosmican/journal/.
+- Reader: Ate Rea /vorlesen.js, Cosmican /cosmican/vorlesen.js, je einmal vor </body>.
+- PDF: Eigenes A4-PDF wird als Gesprächsdatei erstellt und geprüft; kein PDF-Binärartefakt im Repository.
+- GitHub: Branch editorial/2026-12-02-xenthral (Ate Rea) und editorial/2026-12-02-cosmican-xenthral (Cosmican); PR-Nummern und Merge-SHAs werden nach Erstellung ergänzt.
+- Render: Ate Rea srv-dbkf6l2fngtc73f4a040, Cosmican srv-dbrokh9srm7s73enia70; beide auf main, Auto-Deploy yes, nicht suspendiert. Status bis Merge: vorbereitet – Veröffentlichung ausstehend.
+
+
+## 02.12.2026 · Technologisierte Einheit – 3D-Punktwolkenmodell und Holographie
+
+- Titel: Vom 3D-Punktwolkenmodell zum echten Hologramm: Was der Projektor-Prototyp leisten kann.
+- Quellprojekt: Ate Rea / AIte – Technologie- und Projektmaterial.
+- Ausgangstext: ATE_REA_Genesis_des_Lichtreiches.pdf, Seite 660, Text 301; Ursprungseintrag 24.01.2025.
+- Genre: Technische Analyse / 3D-Grafik / Optik.
+- Zielblog: Technologisierte Einheit – Technologiejournal.
+- Abgrenzung: NumPy-/OpenGL-Punktwolke ist Bildschirmrendering. Klassische Holographie benötigt Interferenz- und Wellenfrontinformation. Ein fertiger Projektor ist nicht nachgewiesen.
+- Archiv: Rohtext, redigierte Fassung und Quellenhinweis getrennt unter archiv/rohtexte, archiv/redaktion und archiv/quellen.
+- Reader: /vorlesen.js genau einmal vor </body>.
+- PDF: Eigenes A4-PDF wird als Gesprächsdatei erstellt und geprüft; kein PDF-Binärartefakt im Repository.
+- GitHub: Branch editorial/2026-12-02-hologramm-projektor im Repository gaussa72-boop/Aurealis-Creative-AI; PR-Nummer und Merge-SHA werden nach Erstellung ergänzt.
+- Render: Dienst technologisierte-einheit, srv-dbrq5vtg1s2s73d8a16g; main, Auto-Deploy yes, nicht suspendiert. Status bis Merge: vorbereitet – Veröffentlichung ausstehend.
