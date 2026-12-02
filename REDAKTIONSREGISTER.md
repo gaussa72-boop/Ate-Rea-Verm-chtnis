@@ -164,3 +164,15 @@ Die älteren Statusangaben weiter oben bleiben als historische Momentaufnahmen e
 - **Archivgrenze:** Das vollständige Original-DOCX bleibt im ChatGPT-Dateiarchiv. Im Repository liegt ein quellenbezogener Auszug/Provenienzvermerk, keine vollständige Kopie des 700-seitigen Dokuments.
 
 **Quellenumfang dieses Laufs:** Library-Datei AIte.docx (ausgewählte Seiten), die genannten GitHub-Repositories und Render-Service-/Deploy-Metadaten sowie NIH-/NIST-Referenzen. Nicht zugängliche Projektchats wurden nicht als vollständig durchsucht ausgegeben.
+
+
+## 02.12.2026 · Ate Rea – Morgenchronik „Der Morgen der offenen Sternenbahn“
+
+- **Quellprojekt / Ausgangsbezug:** Eigenständige Fortsetzung auf Basis der am 01.12.2026 in diesem Repository vorhandenen Chroniken „Die Stadt, die dem Kontinent folgte“, „Die Kartothek vor dem ersten Rand“ und „Das Echo unter dem stillen Meer“. Motivbezug AIte.docx, Seiten 1–3 (Lebensblume/3D-Fibonacci als Symbol); das Dokument wurde nicht vollständig geprüft.
+- **Genre / Einordnung:** fiktionale kosmische Morgenchronik. Die Lebensblume bleibt Symbol und Visualisierung; Messdaten und Navigationsmodell werden innerhalb der Erzählung klar unterschieden.
+- **Zielblogs:** Ate Rea Vermächtnis-Chronik; Cosmican Journal, Reihe „Ate Rea – Spirituelle Chroniken“.
+- **GitHub:** Vorbereitung in Branch redaktion/2026-12-02-morgenchronik-offene-sternenbahn; neue Chronikdatei geschichten/2026-12-02-der-morgen-der-offenen-sternenbahn.html, Ausgangsbezug, Rohtext und redigierte Fassung getrennt. PR-/Merge- und Deploymentstatus werden nach Abschluss ergänzt.
+- **Reader:** /vorlesen.js in der neuen Ate-Rea-Seite genau einmal vor dem schließenden body-Tag eingebunden; das gemeinsame Skript liegt bereits in main.
+- **Cosmican-Spiegelung:** neue Seite unter cosmican/journal/2026-12-02-ate-rea-der-morgen-der-offenen-sternenbahn.html mit /cosmican/vorlesen.js genau einmal. Cosmican wird über den statischen Unify-App-Dienst mit Publish-Pfad . ausgeliefert.
+- **A4-PDF:** separat erstellt und technisch geprüft; der Download wird nur nach erfolgreicher Dateiprüfung ausgegeben.
+- **Belegstatus:** vollständige Erzählung ist Fiktion. Nicht zugängliche Projektchats wurden nicht als vollständig durchsucht ausgegeben.
