@@ -211,3 +211,33 @@ Die älteren Statusangaben weiter oben bleiben als historische Momentaufnahmen e
 - **Gelesen:** Technologisierte_Einheit_Version1.docx, 1 Seite; *Full_charge_bereinigt_v4.pdf*, ausgewählte Seiten 15–16 und 41–42.
 - **Nicht lesbar:** *Band_04_Technologisierte_Einheit.pdf* und *Technologisierte_Einheit_2026-12-01_Edge_KI_im_Feld.pdf* wurden in der Bibliothekssuche gefunden, aber Files meldete „file unavailable for this request“. Aus diesen Dateien wurden keine Inhalte abgeleitet.
 - **Umfang:** Es wurde keine vollständige Prüfung des 879-seitigen Full-charge-Bands oder aller Projektchats behauptet.
+
+
+## Redaktioneller Lauf – 02.12.2026, 12:00
+
+### Spirituelle Chronik
+- **Titel:** Die Himmel des Minus – Ate Rea und der Funke der Mitte
+- **Quellprojekt:** Ate Rea / Roman- und Chronikmaterial
+- **Ausgangsbezug:** `Ate_Rea_Quellenarchiv_alle_eindeutigen_Inhalte.txt`, älterer Rohauftrag zu falschen Himmeln, Lichtzentren des Minusbereichs, Quanten-Spiritwelt, Quantenfunken, heiliger Geometrie und Dis → Nichts → E.
+- **Genre:** spirituell-mystische Ursprungschronik; vollständig fiktional.
+- **Zielblogs:** Ate Rea Vermächtnis-Chronik; Cosmican Journal, Reihe „Ate Rea – Spirituelle Chroniken“.
+- **Ate-Rea-Dateien:** `geschichten/2026-12-02-die-himmel-des-minus.html`, `archiv/rohtexte/2026-12-02-die-himmel-des-minus.md`, `archiv/redaktion/2026-12-02-die-himmel-des-minus.md`, `archiv/quellen/2026-12-02-die-himmel-des-minus-ausgangsbezug.md`.
+- **Cosmican-Spiegelung:** `cosmican/journal/2026-12-02-ate-rea-die-himmel-des-minus.html`; Rohtext, redigierte Fassung und Quellenbezug getrennt unter `cosmican/archiv/`.
+- **Reader:** Ate Rea `/vorlesen.js` und Cosmican `/cosmican/vorlesen.js` sind je genau einmal vor `</body>` vorgesehen; gemeinsame Skripte und Seitenstruktur wurden im Repository geprüft.
+- **PDF:** `2026-12-02_ate-rea_ursprungschronik_die-himmel-des-minus_A4.pdf`, A4, 4 Seiten, 53.702 Bytes; erstellt und Text-/Formatprüfung bestanden.
+- **GitHub:** Ate Rea PR #13 (Draft), Cosmican PR #17 (Draft).
+- **Veröffentlichungsstatus:** archiviert – Veröffentlichung ausstehend. Die Render-Workspace-Auswahl war in diesem Lauf nicht verfügbar; Auto-Deploy, Build, Deployment und öffentliche HTTP-Auslieferung wurden daher nicht erneut verifiziert. Nicht als live kennzeichnen.
+
+### Wissenschaftliche Einordnung
+- **Titel:** Dis → Nichts → E: Ein Denkmodell im Spiegel der Physik
+- **Quellprojekt:** Quantenformel / ältere Arbeitsfassung „Die Transformation von Dis zu E“, Entwurf der Kapitel 5–8.
+- **Genre:** Meta-Wissenschaft / wissenschaftliche Einordnung; Projektmetapher getrennt von etablierter Physik.
+- **Ziel:** Meta-Wissenschaftsforum und Wissenschaftsblogs.
+- **Archiv:** Quantenformel-Repository `docs/research/`; Rohtext, redigierte Fassung, Quellenstatus und Index getrennt.
+- **PDF:** `2026-12-02_quantenformel_dis-nichts-e_physik-und-metapher_A4.pdf`, A4, 4 Seiten, 55.768 Bytes; erstellt und Text-/Formatprüfung bestanden.
+- **GitHub:** Quantenformel PR #1 (Draft).
+- **Veröffentlichungsstatus:** archiviert – Veröffentlichung ausstehend. Ein passendes Meta-Wissenschaftsforum-Repository und ein Render-Service konnten in diesem Lauf nicht verifiziert werden. Keine öffentliche Blogveröffentlichung behauptet.
+
+### Quellen- und Umfangsgrenze
+- Der Quellenarchiv-Abschnitt zu den falschen Himmeln und der ältere Dis-E-Entwurf wurden gezielt abgerufen. Die gesamte 8-MB-Quelldatei und alle zugehörigen Projektchats wurden nicht vollständig ausgewertet.
+- Wissenschaftliche Referenzen im Dis-E-Beitrag: CERN (Higgs-Mechanismus), NIST (Vakuumfluktuationen), Nature (elektromagnetischer Vakuumzustand), CERN Yellow Report (Paarbildung), NASA (frühes Universum), OpenStax (erster Hauptsatz) und TME (Magnetmotoren).
