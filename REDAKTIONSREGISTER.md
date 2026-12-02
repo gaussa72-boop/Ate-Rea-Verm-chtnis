@@ -291,3 +291,13 @@ Die älteren Statusangaben weiter oben bleiben als historische Momentaufnahmen e
 
 ### Umfangsgrenze
 - In diesem Lauf wurden die zugänglichen Ate-Rea-Branches/PRs und die genannten Projektdateien geprüft. Nicht zugängliche Projektchats und nicht lesbare Quelldateien wurden nicht als vollständig durchsucht ausgegeben.
+
+
+## 02.12.2026 · Finaler Render-Statusnachtrag
+
+- **Ate Rea:** Der Render-Dienst `Ate-Rea-Vermächtnis` hat den Main-Commit `3ec0640a403b5eed4c5c52cf1470b3b246c38712` mit Deployment `dep-dc8566sipgvc73fm5mpg` erfolgreich als `live` abgeschlossen. Dieses Deployment enthält PR #12 (Mittags- und Abendchronik) sowie die zuvor gemergte Ursprungschronik aus PR #13.
+- **Cosmican:** Der Render-Dienst `ultima-central-45ne` hat den Main-Commit `ade04ea933a37bad22784d1efe6f51cf980f9ac6` mit Deployment `dep-dc856qss728c73f4088g` erfolgreich als `live` abgeschlossen. Dieses Deployment enthält PR #18 (Mittags- und Abendchronik) sowie PR #17 (Ursprungschronik).
+- **Meta-Wissenschaftsforum:** Deployment `dep-dc8524gu01pc73cp960g` für PR #4 ist `live`.
+- **Quantenformel:** Deployment `dep-dc8568qjnfac73bkjge0` für das aktualisierte Forschungsregister ist `live`.
+- **Öffentliche Inhaltsprüfung:** Die Seiten- und Reader-URLs konnten wegen DNS-Auflösungsfehlern in der aktuellen Laufumgebung nicht direkt per HTTP abgerufen werden. Render-Build/Deploy-Status ist verifiziert; öffentliche HTTP-Auslieferung bleibt ausdrücklich `nicht verifiziert`.
+- **Reader-Prüfung auf GitHub main:** Die drei neuen Ate-Rea-Seiten, die zwei neuen Cosmican-Seiten und der Meta-Wissenschaftsbeitrag enthalten jeweils genau eine gemeinsame Script-Einbindung.
