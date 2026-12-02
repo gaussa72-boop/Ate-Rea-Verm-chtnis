@@ -265,3 +265,29 @@ Die älteren Statusangaben weiter oben bleiben als historische Momentaufnahmen e
 - **PDF:** `2026-12-02_ate-rea_abendchronik_das-licht-das-nicht-gerufen-werden-wollte_A4.pdf`, A4, 4 Seiten, 52.168 Bytes; erstellt und geprüft, nicht als PDF-Binärdatei committed.
 - **GitHub:** PR #12, Branch `automation/mittag-chronik-2026-12-02`.
 - **Veröffentlichungsstatus:** vorbereitet – Veröffentlichung ausstehend bis Merge, Render-Deploy und öffentlicher Inhaltsprüfung.
+
+
+## 02.12.2026 · Deployment- und Archivnachtrag nach Merge
+
+### Ate Rea – neue Chroniken
+- **Die Himmel des Minus:** PR #13 gemergt; Main-Commit `0b01fff6b3d5b35f872017820e43507a51e51818`. Render-Deploy `dep-dc851ufb9u1s73fq8avg` meldet `live`. Öffentliche HTTP-Inhaltsprüfung konnte wegen DNS-Auflösungsfehlern in der aktuellen Laufumgebung nicht abgeschlossen werden.
+- **Die Brücke der stillen Signale** (Mittag) und **Das Licht, das nicht gerufen werden wollte** (Abend): PR #12 gemergt; Main-Commit `1c086c2eba7dad2c460d9059f6f463ab962a64c4`. Der Render-Dienst `srv-dbkf6l2fngtc73f4a040` ist auf `main`, Auto-Deploy `yes`, nicht suspendiert. In der Deployment-Liste ist noch kein Deploy für diesen Commit sichtbar; Status daher `merged – Auto-Deploy ausstehend`, nicht live.
+- **Reader:** Alle drei neuen Ate-Rea-HTML-Seiten vom 02.12.2026 enthalten `/vorlesen.js` genau einmal. Das gemeinsame Skript liegt im Repository-Root.
+
+### Cosmican – Spiegelungen
+- **Die Himmel des Minus:** PR #17 gemergt; Main-Commit `7776468c848818e55e3b6f2b4b20507b78206f15`. Render-Deploy `dep-dc8521u417fc73a6bhf0` meldet `live`; öffentliche HTTP-Inhaltsprüfung aus der aktuellen Laufumgebung nicht möglich.
+- **Die Brücke der stillen Signale** und **Das Licht, das nicht gerufen werden wollte:** PR #18 gemergt; Main-Commit `0115f50c72c00080b60ebfdf11db132b102f431c`. Der Render-Dienst `srv-dbrokh9srm7s73enia70` ist auf `main`, Auto-Deploy `yes`, nicht suspendiert. Noch kein Deploy für diesen Commit in der Deployment-Liste sichtbar; Status `merged – Auto-Deploy ausstehend`.
+- **Reader:** Beide neuen Cosmican-HTML-Seiten enthalten `/cosmican/vorlesen.js` genau einmal; das gemeinsame Skript ist im Repository vorhanden.
+
+### Quantenformel und Meta-Wissenschaftsforum
+- **Dis → Nichts → E: Ein Denkmodell im Spiegel der Physik:** Quantenformel PR #1 gemergt; Main-Commit `34145db1a3028debfada2691de1bcd6fcbb83c31`. Render-Deploy `dep-dc8522ijnfac73bke35g` meldet `live`.
+- Öffentlicher Meta-Wissenschaftsforum-Beitrag: CharacterVerse PR #4 gemergt; Main-Commit `152586a8b885d8b8caf117190fadb7921e2e8a13`. Render-Deploy `dep-dc8524gu01pc73cp960g` meldet `live`. Der Reader liegt im Publish-Pfad als identische Kopie von `public/vorlesen.js`; die Seite bindet ihn genau einmal ein.
+- Öffentliche HTTP-/Reader-Prüfung dieser beiden Dienste war in der Laufumgebung wegen DNS-Auflösungsfehlern nicht möglich. Render-Status `live` wird deshalb getrennt von der öffentlichen Inhaltsprüfung dokumentiert.
+
+### A4-PDF-Sammelausgabe
+- **Alle fünf neuen Ate-Rea-Geschichten:** `2026-12-02_ate-rea_alle-neuen-geschichten_5-geschichten_A4.pdf`, A4, 20 Seiten, 300.536 Bytes; erstellt und auf Seitenformat, Textauslesbarkeit und Vorhandensein aller fünf Titel geprüft.
+- Einzel-PDFs der Mittagschronik: 3 Seiten, 49.857 Bytes; Abendchronik: 4 Seiten, 52.168 Bytes. Die drei vorherigen Einzel-PDFs und die 12-seitige Zwischensammelausgabe sind ebenfalls erhalten.
+- PDFs sind Gesprächsdateien; sie wurden nicht als Binärdateien in GitHub committed.
+
+### Umfangsgrenze
+- In diesem Lauf wurden die zugänglichen Ate-Rea-Branches/PRs und die genannten Projektdateien geprüft. Nicht zugängliche Projektchats und nicht lesbare Quelldateien wurden nicht als vollständig durchsucht ausgegeben.
