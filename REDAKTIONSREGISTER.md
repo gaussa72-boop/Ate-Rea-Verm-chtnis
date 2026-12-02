@@ -237,7 +237,7 @@ Die älteren Statusangaben weiter oben bleiben als historische Momentaufnahmen e
 - **Archiv:** Quantenformel-Repository `docs/research/`; Rohtext, redigierte Fassung, Quellenstatus und Index getrennt.
 - **PDF:** `2026-12-02_quantenformel_dis-nichts-e_physik-und-metapher_A4.pdf`, A4, 4 Seiten, 55.768 Bytes; erstellt und Text-/Formatprüfung bestanden.
 - **GitHub:** Quantenformel PR #1 (Draft).
-- **Veröffentlichungsstatus:** archiviert – Veröffentlichung ausstehend. Ein passendes Meta-Wissenschaftsforum-Repository und ein Render-Service konnten in diesem Lauf nicht verifiziert werden. Keine öffentliche Blogveröffentlichung behauptet.
+- **Veröffentlichungsstatus:** archiviert – Veröffentlichung ausstehend. Verifizierter Zielblog: `gaussa72-boop/ate-rea-characterverse`, Render-Dienst `meta-wissenschaftsforum` (`srv-dc2fa0nlk1mc739q9ql0`), Branch `main`, Publish-Pfad `meta-wissenschaftsforum/`, Auto-Deploy `yes`, nicht suspendiert. Öffentliche HTML-Seite und gemeinsamer Reader liegen in Draft PR [#4](https://github.com/gaussa72-boop/ate-rea-characterverse/pull/4). Die Quantenformel-Archivierung ist nicht mit der öffentlichen Veröffentlichung gleichzusetzen; diese bleibt bis Merge, Deploy und HTTP-Prüfung ausstehend.
 
 ### Quellen- und Umfangsgrenze
 - Der Quellenarchiv-Abschnitt zu den falschen Himmeln und der ältere Dis-E-Entwurf wurden gezielt abgerufen. Die gesamte 8-MB-Quelldatei und alle zugehörigen Projektchats wurden nicht vollständig ausgewertet.
