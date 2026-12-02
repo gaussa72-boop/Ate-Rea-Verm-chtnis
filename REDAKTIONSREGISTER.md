@@ -362,3 +362,14 @@ Die älteren Statusangaben weiter oben bleiben als historische Momentaufnahmen e
 - Technologisierte Einheit: Dienst srv-dbrq5vtg1s2s73d8a16g, main, Auto-Deploy yes, nicht suspendiert. Letzter zurückgegebener Live-Deploy dep-dc7qjdjbc2fs73894gc0 zeigt noch den vorherigen Commit 16504011fc1107e0155e410d4ada6238397d01b9; der neue Merge-Commit ist in der Deployliste noch nicht sichtbar.
 - Öffentliche HTTP-Prüfung der drei neuen URLs lieferte im Webzugriff einen internen Abruffehler. Daher Status: GitHub main gemergt; Render-Auto-Deploy ausstehend; öffentliche Inhaltsauslieferung nicht verifiziert.
 - Es wurde kein manueller Deploy erzwungen. Auto-Deploy bleibt aktiviert.
+ 
+
+## 02.12.2026 · Finaler Deployment- und PDF-Status – Xenthral
+
+- **Ate Rea:** PR #14 gemergt (Merge-Commit d374488db97790093508819f44a85d179f8cf716). Render-Deploy dep-dc85gl4ipgvc73fmk2p0 ist erfolgreich als live abgeschlossen und enthält den aktuellen Main-Stand mit der Xenthral-Seite und dem Register.
+- **Cosmican:** PR #19 gemergt (Merge-Commit 52a877828d3ba4d01db7a12844cdfbca66aef3fa). Render-Deploy dep-dc85grou01pc73cpse9g ist erfolgreich als live abgeschlossen und enthält den aktuellen Main-Stand mit der Journal-Spiegelung und dem Cosmican-Archivregister.
+- **Technologisierte Einheit:** PR #7 gemergt (Merge-Commit 559e3f757db71e6979821c4bc724b62ce99cec1c). Render-Deploy dep-dc85glvb9u1s73fqri70 ist erfolgreich als live abgeschlossen und enthält den aktuellen Main-Stand mit dem 3D-Punktwolken-/Holographiebeitrag und dem Archivregister.
+- **Auto-Deploy:** Bei allen drei Diensten weiterhin yes, Branch main, nicht suspendiert. Keine manuellen Deploys ausgelöst.
+- **Öffentliche Inhaltsprüfung:** Direkte HTTP-Aufrufe der drei onrender.com-Seiten scheiterten in der Laufumgebung an DNS-/Abruffehlern. Deshalb: Render-Deploy live verifiziert; öffentliche Inhaltsauslieferung nicht verifiziert.
+- **A4-PDFs:** Xenthral-Einzel-PDF 3 Seiten / 52.643 Bytes; Sammelausgabe aller vier neuen Ate-Rea-Geschichten 15 Seiten / 208.123 Bytes; Technologisierte-Einheit-PDF 4 Seiten / 52.407 Bytes. Alle drei Dateien wurden auf A4-Seitenformat und auslesbaren Text geprüft.
+- **Gesprächsdateien:** PDFs liegen als geprüfte Gesprächsdateien vor und wurden nicht als Binärdateien in GitHub committed.
