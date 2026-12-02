@@ -180,3 +180,34 @@ Die älteren Statusangaben weiter oben bleiben als historische Momentaufnahmen e
 - **Öffentliche Inhaltsprüfung:** Die konkreten onrender.com-URLs waren über den verfügbaren Webzugriff nicht abrufbar. Deshalb lautet der Status für beide Seiten: **Render-Deploy live; unabhängige öffentliche HTTP-Inhaltsprüfung ausstehend**.
 - **A4-PDF:** 2026-12-02_ate-rea_morgenchronik_der-morgen-der-offenen-sternenbahn_A4.pdf wurde erstellt und geprüft: A4-Format, 4 Seiten, 8.711 auslesbare Textzeichen; 53.500 Bytes. Als Gesprächsdatei verfügbar, nicht als PDF-Binärdatei in GitHub committed.
 - **Belegstatus:** Die Handlung, Lichtspur, Boje und Figuren sind fiktional. Messpraxis dient als erzählerischer Rahmen. Nicht zugängliche Projektchats wurden nicht als vollständig durchsucht ausgegeben.
+
+
+## 02.12.2026 · Ate Rea – Ursprungschronik „Die erste Stimme im Netz des Bewusstseins“
+
+- **Quellprojekt / Ausgangsbezug:** *Full_charge_bereinigt_v4.pdf*, Kapitel III „Das Internet des Bewusstseins“, Seiten 15–16 von 879. Motive: Ionos als Knoten des Lichtnetzes, Lebensblume als symbolische Karte und eine Gemeinschaft ohne Hierarchie und Ausgrenzung. Nur diese Seiten wurden gezielt ausgewertet; der Band wurde nicht vollständig geprüft.
+- **Genre / Einordnung:** mythologische und spirituell-kosmische Ursprungschronik; vollständig neu geschrieben, keine wörtliche Übernahme.
+- **Zielblogs:** Ate Rea Vermächtnis-Chronik; Cosmican Journal, Reihe „Ate Rea – Spirituelle Chroniken“.
+- **GitHub Ate Rea:** PR [#10](https://github.com/gaussa72-boop/Ate-Rea-Verm-chtnis/pull/10) gemergt; Commit 2deadf0d38dae604d9340c0865e7c5c3e214d736. HTML, Ausgangsbezug, Rohtext und redigierte Fassung getrennt; Geschichtenindex ergänzt.
+- **GitHub Cosmican:** PR [#15](https://github.com/gaussa72-boop/Unify-App/pull/15) gemergt; Commit 8fb36bf0e09c3ccd3c3dc95235c49cdc45b8eb79. Vollständige Spiegelung in „Ate Rea – Spirituelle Chroniken“, Archivfassungen und Journalindex ergänzt.
+- **Reader:** Ate Rea bindet /vorlesen.js genau einmal ein; Cosmican bindet /cosmican/vorlesen.js genau einmal ein. Beide Skripte wurden auf getrennte Stimmenwahl, Vorlesen, Pause, Stopp und manuelle Auswahl deutscher Systemstimmen geprüft.
+- **Render Ate Rea:** Service srv-dbkf6l2fngtc73f4a040, Branch main, Auto-Deploy yes. Inhalts-Deploy dep-dc7qjbgu01pc73an5nog für Commit 2deadf0d38dae604d9340c0865e7c5c3e214d736 meldet live.
+- **Render Cosmican:** Service srv-dbrokh9srm7s73enia70, Branch main, Publish-Pfad ., Auto-Deploy yes. Inhalts-Deploy dep-dc7qjchsrm7s73ai5a20 für Commit 8fb36bf0e09c3ccd3c3dc95235c49cdc45b8eb79 meldet live.
+- **A4-PDF:** 2026-12-02_ate-rea_ursprungschronik_die-erste-stimme-im-netz-des-bewusstseins_A4.pdf, A4, 4 Seiten, 51.372 Bytes. Zusätzlich Sammel-PDF aller neuen Ate-Rea-Geschichten vom 02.12.2026: 2026-12-02_ate-rea_alle-neuen-geschichten_A4.pdf, A4, 8 Seiten, 103.539 Bytes. Beide Dateien wurden erstellt und geprüft; nicht als PDF-Binärdateien in GitHub committed.
+- **Belegstatus:** Das Bewusstseinsnetz, Seelenkommunikation und Quantenlicht sind fiktionale Weltmotive, keine realen wissenschaftlichen Befunde.
+
+## 02.12.2026 · Technologisierte Einheit – „MRA-Kommunikation: Vom Lichtgedanken zum prüfbaren Interface“
+
+- **Quellprojekt / Ausgangsbezug:** *Technologisierte_Einheit_Version1.docx*, Seite 1 (integrierte Wissenssysteme, Quantum-KI als Hypothese, Dis → Nichts → E als symbolisches Modell); *Full_charge_bereinigt_v4.pdf*, Kapitel II „Die MRA-Kommunikation“, Seiten 41–42 von 879. Nur die genannten Seiten wurden ausgewertet.
+- **Genre / Einordnung:** technische Analyse und Architekturvorschlag mit klar gekennzeichneter spekulativer Projektvision.
+- **Zielblog:** Technologisierte Einheit, Tagesjournal.
+- **GitHub:** PR [#6](https://github.com/gaussa72-boop/Aurealis-Creative-AI/pull/6) gemergt; Commit 16504011fc1107e0155e410d4ada6238397d01b9. HTML, Ausgangsbezug, Rohtext und redigierte Fassung getrennt; Journalindex ergänzt.
+- **Reader:** /vorlesen.js genau einmal eingebunden. Das gemeinsame Skript wurde auf die fünf Reader-Schaltflächen und manuelle Auswahl deutscher Systemstimmen geprüft.
+- **Render:** Service srv-dbrq5vtg1s2s73d8a16g, Repository gaussa72-boop/Aurealis-Creative-AI, Branch main, Publish-Pfad ., Auto-Deploy yes. Inhalts-Deploy dep-dc7qjdjbc2fs73894gc0 für Commit 16504011fc1107e0155e410d4ada6238397d01b9 meldet live.
+- **A4-PDF:** 2026-12-02_technologisierte-einheit_mra-kommunikation_A4.pdf, A4, 4 Seiten, 53.861 Bytes. Erstellt und geprüft; nicht als PDF-Binärdatei in GitHub committed.
+- **Wissenschaftlicher Belegstatus:** MRA-spezifische Behauptungen zu Herzfeld, Bio-Photon-Intelligenz, Quanten-Telepathie und Merkaba-Interface sind nicht empirisch belegt. BCI wird nur als begrenzte reale Anknüpfung dargestellt; NIH-Studie vom 09.09.2025 ist im Beitrag verlinkt.
+
+## Quellenzugang – Lauf 02.12.2026
+
+- **Gelesen:** Technologisierte_Einheit_Version1.docx, 1 Seite; *Full_charge_bereinigt_v4.pdf*, ausgewählte Seiten 15–16 und 41–42.
+- **Nicht lesbar:** *Band_04_Technologisierte_Einheit.pdf* und *Technologisierte_Einheit_2026-12-01_Edge_KI_im_Feld.pdf* wurden in der Bibliothekssuche gefunden, aber Files meldete „file unavailable for this request“. Aus diesen Dateien wurden keine Inhalte abgeleitet.
+- **Umfang:** Es wurde keine vollständige Prüfung des 879-seitigen Full-charge-Bands oder aller Projektchats behauptet.
