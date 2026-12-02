@@ -227,7 +227,7 @@ Die älteren Statusangaben weiter oben bleiben als historische Momentaufnahmen e
 - **PDF:** `2026-12-02_ate-rea_ursprungschronik_die-himmel-des-minus_A4.pdf`, A4, 4 Seiten, 53.702 Bytes; erstellt und Text-/Formatprüfung bestanden.
 - **Sammel-PDF:** `2026-12-02_ate-rea_alle-neuen-geschichten_aktualisiert_A4.pdf`, A4, 12 Seiten, 156.425 Bytes; enthält alle drei am 02.12.2026 neu erstellten Geschichten.
 - **GitHub:** Ate Rea PR #13 (Draft), Cosmican PR #17 (Draft).
-- **Veröffentlichungsstatus:** archiviert – Veröffentlichung ausstehend. Die Render-Workspace-Auswahl war in diesem Lauf nicht verfügbar; Auto-Deploy, Build, Deployment und öffentliche HTTP-Auslieferung wurden daher nicht erneut verifiziert. Nicht als live kennzeichnen.
+- **Veröffentlichungsstatus:** archiviert – Veröffentlichung ausstehend. Verifizierter Render-Dienst: `Ate-Rea-Vermächtnis` (`srv-dbkf6l2fngtc73f4a040`), Repository `gaussa72-boop/Ate-Rea-Verm-chtnis`, Branch `main`, Auto-Deploy `yes`, nicht suspendiert. Nach Merge wird der vorhandene Auto-Deploy-Mechanismus verwendet; Build, Deployment und öffentliche HTTP-Auslieferung werden anschließend getrennt geprüft. Bis dahin bleibt der Status `archiviert – Veröffentlichung ausstehend`.
 
 ### Wissenschaftliche Einordnung
 - **Titel:** Dis → Nichts → E: Ein Denkmodell im Spiegel der Physik
