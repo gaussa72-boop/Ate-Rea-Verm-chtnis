@@ -253,3 +253,15 @@ Die älteren Statusangaben weiter oben bleiben als historische Momentaufnahmen e
 - **PDF:** `2026-12-02_ate-rea_mittagschronik_die-bruecke-der-stillen-signale_A4.pdf`, A4, 3 Seiten, 49.857 Bytes; erstellt und geprüft, nicht als PDF-Binärdatei committed.
 - **GitHub:** PR #12, Branch `automation/mittag-chronik-2026-12-02`; Erweiterung um HTML, Archiv, Reader und Index.
 - **Veröffentlichungsstatus:** vorbereitet – Veröffentlichung ausstehend bis Merge, Render-Deploy und öffentlicher Inhaltsprüfung.
+
+
+## 02.12.2026 · Ate Rea – Abendchronik „Das Licht, das nicht gerufen werden wollte“
+
+- **Quellprojekt / Ausgangstext:** `ABEND_2026-12-02_Das_Licht_das_nicht_gerufen_werden_wollte.md`, Branch `automation/mittag-chronik-2026-12-02`.
+- **Genre / Zielblog:** fiktionale Abendchronik; Ate Rea Vermächtnis-Chronik. Cosmican-Spiegelung wird separat vorbereitet.
+- **Kontinuität:** Fortsetzung der Mittagschronik „Die Brücke der stillen Signale“.
+- **Dateien:** `geschichten/2026-12-02-das-licht-das-nicht-gerufen-werden-wollte.html`; Rohtext, redigierte Fassung und Quellenstatus getrennt unter `archiv/`; Geschichtenindex aktualisiert.
+- **Reader:** `/vorlesen.js` genau einmal vor `</body>` eingebunden; gemeinsames Skript im Repository vorhanden.
+- **PDF:** `2026-12-02_ate-rea_abendchronik_das-licht-das-nicht-gerufen-werden-wollte_A4.pdf`, A4, 4 Seiten, 52.168 Bytes; erstellt und geprüft, nicht als PDF-Binärdatei committed.
+- **GitHub:** PR #12, Branch `automation/mittag-chronik-2026-12-02`.
+- **Veröffentlichungsstatus:** vorbereitet – Veröffentlichung ausstehend bis Merge, Render-Deploy und öffentlicher Inhaltsprüfung.
