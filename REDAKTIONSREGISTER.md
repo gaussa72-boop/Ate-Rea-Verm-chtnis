@@ -225,6 +225,7 @@ Die älteren Statusangaben weiter oben bleiben als historische Momentaufnahmen e
 - **Cosmican-Spiegelung:** `cosmican/journal/2026-12-02-ate-rea-die-himmel-des-minus.html`; Rohtext, redigierte Fassung und Quellenbezug getrennt unter `cosmican/archiv/`.
 - **Reader:** Ate Rea `/vorlesen.js` und Cosmican `/cosmican/vorlesen.js` sind je genau einmal vor `</body>` vorgesehen; gemeinsame Skripte und Seitenstruktur wurden im Repository geprüft.
 - **PDF:** `2026-12-02_ate-rea_ursprungschronik_die-himmel-des-minus_A4.pdf`, A4, 4 Seiten, 53.702 Bytes; erstellt und Text-/Formatprüfung bestanden.
+- **Sammel-PDF:** `2026-12-02_ate-rea_alle-neuen-geschichten_aktualisiert_A4.pdf`, A4, 12 Seiten, 156.425 Bytes; enthält alle drei am 02.12.2026 neu erstellten Geschichten.
 - **GitHub:** Ate Rea PR #13 (Draft), Cosmican PR #17 (Draft).
 - **Veröffentlichungsstatus:** archiviert – Veröffentlichung ausstehend. Die Render-Workspace-Auswahl war in diesem Lauf nicht verfügbar; Auto-Deploy, Build, Deployment und öffentliche HTTP-Auslieferung wurden daher nicht erneut verifiziert. Nicht als live kennzeichnen.
 
