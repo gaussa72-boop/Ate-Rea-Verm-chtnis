@@ -332,3 +332,33 @@ Die älteren Statusangaben weiter oben bleiben als historische Momentaufnahmen e
 - PDF: Eigenes A4-PDF wird als Gesprächsdatei erstellt und geprüft; kein PDF-Binärartefakt im Repository.
 - GitHub: Branch editorial/2026-12-02-hologramm-projektor im Repository gaussa72-boop/Aurealis-Creative-AI; PR-Nummer und Merge-SHA werden nach Erstellung ergänzt.
 - Render: Dienst technologisierte-einheit, srv-dbrq5vtg1s2s73d8a16g; main, Auto-Deploy yes, nicht suspendiert. Status bis Merge: vorbereitet – Veröffentlichung ausstehend.
+
+
+## 02.12.2026 · Xenthral und 3D-Punktwolken/Holographie – Merge- und Deploymentstatus
+
+### Ate Rea – Die Sonne gehört allen
+- PR #14 gemergt; Merge-Commit d374488db97790093508819f44a85d179f8cf716.
+- Quellfundstellen: ATE_REA_Genesis_des_Lichtreiches.pdf, Seite 659, Text 300; Variantenfundstelle Seite 830, Text 447.
+- Rohtext, redigierte Fassung und Quellenhinweis liegen getrennt im Repository. Die Geschichtenbibliothek wurde ergänzt.
+- Reader: /vorlesen.js genau einmal vor </body>; Skript im Repository-Root vorhanden.
+- A4-PDF: 3 Seiten, 52.643 Bytes, Format und Textauslesbarkeit geprüft. Sammelausgabe mit vier Geschichten: 15 Seiten, 208.123 Bytes, A4 und Textauslesbarkeit geprüft.
+
+### Cosmican – Spiegelung in „Ate Rea – Spirituelle Chroniken“
+- PR #19 gemergt; Merge-Commit 52a877828d3ba4d01db7a12844cdfbca66aef3fa.
+- Rohtext, redigierte Fassung und Quellenhinweis getrennt unter cosmican/archiv; Journalindex ergänzt.
+- Reader: /cosmican/vorlesen.js genau einmal vor </body>; Skript im Repository vorhanden.
+- A4-PDF wird mit der Ate-Rea-Originalgeschichte geteilt; keine doppelte Geschichte gezählt.
+
+### Technologisierte Einheit – 3D-Punktwolkenmodell und Holographie
+- PR #7 gemergt; Merge-Commit 559e3f757db71e6979821c4bc724b62ce99cec1c.
+- Quellfundstelle: ATE_REA_Genesis_des_Lichtreiches.pdf, Seite 660, Text 301.
+- Rohtext, redigierte Fassung und Quellenhinweis getrennt unter archiv/; Tagesjournalindex und Archivregister ergänzt.
+- Reader: /vorlesen.js genau einmal vor </body>; Skript im Repository-Root vorhanden.
+- A4-PDF: 4 Seiten, 52.407 Bytes, Format und Textauslesbarkeit geprüft.
+
+### Render-Status nach Merge
+- Ate Rea: Dienst srv-dbkf6l2fngtc73f4a040, main, Auto-Deploy yes, nicht suspendiert. Letzter zurückgegebener Live-Deploy dep-dc857vi0v4es73fv5980 zeigt noch den vorherigen Commit 7a0298607acd0e3d739c7c356e804a38c9c9b4b8; der neue Merge-Commit ist in der Deployliste noch nicht sichtbar.
+- Cosmican: Dienst srv-dbrokh9srm7s73enia70, main, Auto-Deploy yes, nicht suspendiert. Letzter zurückgegebener Live-Deploy dep-dc8584mk88is73arco5g zeigt noch den vorherigen Commit 9d987de57405df6758cfd430577e5dd18117720e; der neue Merge-Commit ist in der Deployliste noch nicht sichtbar.
+- Technologisierte Einheit: Dienst srv-dbrq5vtg1s2s73d8a16g, main, Auto-Deploy yes, nicht suspendiert. Letzter zurückgegebener Live-Deploy dep-dc7qjdjbc2fs73894gc0 zeigt noch den vorherigen Commit 16504011fc1107e0155e410d4ada6238397d01b9; der neue Merge-Commit ist in der Deployliste noch nicht sichtbar.
+- Öffentliche HTTP-Prüfung der drei neuen URLs lieferte im Webzugriff einen internen Abruffehler. Daher Status: GitHub main gemergt; Render-Auto-Deploy ausstehend; öffentliche Inhaltsauslieferung nicht verifiziert.
+- Es wurde kein manueller Deploy erzwungen. Auto-Deploy bleibt aktiviert.
