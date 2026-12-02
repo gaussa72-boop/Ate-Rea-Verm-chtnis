@@ -166,13 +166,17 @@ Die älteren Statusangaben weiter oben bleiben als historische Momentaufnahmen e
 **Quellenumfang dieses Laufs:** Library-Datei AIte.docx (ausgewählte Seiten), die genannten GitHub-Repositories und Render-Service-/Deploy-Metadaten sowie NIH-/NIST-Referenzen. Nicht zugängliche Projektchats wurden nicht als vollständig durchsucht ausgegeben.
 
 
+
 ## 02.12.2026 · Ate Rea – Morgenchronik „Der Morgen der offenen Sternenbahn“
 
 - **Quellprojekt / Ausgangsbezug:** Eigenständige Fortsetzung auf Basis der am 01.12.2026 in diesem Repository vorhandenen Chroniken „Die Stadt, die dem Kontinent folgte“, „Die Kartothek vor dem ersten Rand“ und „Das Echo unter dem stillen Meer“. Motivbezug AIte.docx, Seiten 1–3 (Lebensblume/3D-Fibonacci als Symbol); das Dokument wurde nicht vollständig geprüft.
 - **Genre / Einordnung:** fiktionale kosmische Morgenchronik. Die Lebensblume bleibt Symbol und Visualisierung; Messdaten und Navigationsmodell werden innerhalb der Erzählung klar unterschieden.
 - **Zielblogs:** Ate Rea Vermächtnis-Chronik; Cosmican Journal, Reihe „Ate Rea – Spirituelle Chroniken“.
-- **GitHub:** Vorbereitung in Branch redaktion/2026-12-02-morgenchronik-offene-sternenbahn; neue Chronikdatei geschichten/2026-12-02-der-morgen-der-offenen-sternenbahn.html, Ausgangsbezug, Rohtext und redigierte Fassung getrennt. PR-/Merge- und Deploymentstatus werden nach Abschluss ergänzt.
-- **Reader:** /vorlesen.js in der neuen Ate-Rea-Seite genau einmal vor dem schließenden body-Tag eingebunden; das gemeinsame Skript liegt bereits in main.
-- **Cosmican-Spiegelung:** neue Seite unter cosmican/journal/2026-12-02-ate-rea-der-morgen-der-offenen-sternenbahn.html mit /cosmican/vorlesen.js genau einmal. Cosmican wird über den statischen Unify-App-Dienst mit Publish-Pfad . ausgeliefert.
-- **A4-PDF:** separat erstellt und technisch geprüft; der Download wird nur nach erfolgreicher Dateiprüfung ausgegeben.
-- **Belegstatus:** vollständige Erzählung ist Fiktion. Nicht zugängliche Projektchats wurden nicht als vollständig durchsucht ausgegeben.
+- **GitHub Ate Rea:** PR [#6](https://github.com/gaussa72-boop/Ate-Rea-Verm-chtnis/pull/6) gemergt. Merge-Commit: 6ec37d478729eaedc0cae3620a2b417afa8a7dc2. Neue HTML-Seite, Ausgangsbezug, Rohtext und redigierte Fassung getrennt; Geschichtenindex und dieses Register aktualisiert.
+- **GitHub Cosmican:** PR [#13](https://github.com/gaussa72-boop/Unify-App/pull/13) gemergt. Merge-Commit: 2a0d490b3c8ddb722bc0debd6628b0e5a05b2e42. Vollständige Spiegelung in „Ate Rea – Spirituelle Chroniken“, getrennte Archivfassungen und Journalindex ergänzt.
+- **Reader:** Die Ate-Rea-Seite bindet /vorlesen.js genau einmal vor dem schließenden body-Tag ein. Die Cosmican-Seite bindet /cosmican/vorlesen.js genau einmal ein. Beide gemeinsamen Skripte waren bereits in main vorhanden.
+- **Render Ate Rea:** Dienst Ate-Rea-Vermächtnis, Service srv-dbkf6l2fngtc73f4a040, Repository gaussa72-boop/Ate-Rea-Verm-chtnis, Branch main, Auto-Deploy yes. Deploy dep-dc7qelcipgvc73dsa9u0 für Commit 6ec37d478729eaedc0cae3620a2b417afa8a7dc2 meldet live.
+- **Render Cosmican:** Dienst ultima-central-45ne, Service srv-dbrokh9srm7s73enia70, Repository gaussa72-boop/Unify-App, Branch main, Publish-Pfad ., Auto-Deploy yes. Deploy dep-dc7qemjrjlhs73bpmo40 für Commit 2a0d490b3c8ddb722bc0debd6628b0e5a05b2e42 meldet live.
+- **Öffentliche Inhaltsprüfung:** Die konkreten onrender.com-URLs waren über den verfügbaren Webzugriff nicht abrufbar. Deshalb lautet der Status für beide Seiten: **Render-Deploy live; unabhängige öffentliche HTTP-Inhaltsprüfung ausstehend**.
+- **A4-PDF:** 2026-12-02_ate-rea_morgenchronik_der-morgen-der-offenen-sternenbahn_A4.pdf wurde erstellt und geprüft: A4-Format, 4 Seiten, 8.564 auslesbare Textzeichen. Als Gesprächsdatei verfügbar, nicht als PDF-Binärdatei in GitHub committed.
+- **Belegstatus:** Die Handlung, Lichtspur, Boje und Figuren sind fiktional. Messpraxis dient als erzählerischer Rahmen. Nicht zugängliche Projektchats wurden nicht als vollständig durchsucht ausgegeben.
