@@ -23,3 +23,13 @@ Chronologischer Index der archivierten Beiträge.
 - **Redigierte Fassung:** [content/edited/2026/12/2026-12-04-abend-das-siegel-aus-asche.md](../edited/2026/12/2026-12-04-abend-das-siegel-aus-asche.md)
 - **Veröffentlichungsstatus:** archiviert – Veröffentlichung ausstehend
 - **Deployment:** nicht verifiziert; keine Veröffentlichung behauptet.
+
+## 2026-12-04 – Tagesband Teil IV
+- **Titel:** Das Urteil der sieben Siegel
+- **Quellprojekt:** Roman erstellen / zugängliche Ate-Rea-Projektmotive; Fortsetzung der Teile II und III
+- **Genre:** Fiktion – mythologisch-kosmischer Agententhriller
+- **Zielblog:** Ate Rea Vermächtnis; Cosmican Lux Syndicate – „Ate Rea – Spirituelle Chroniken“
+- **Rohfassung:** [content/raw/2026/12/2026-12-04-nacht-das-urteil-der-sieben-siegel.md](../raw/2026/12/2026-12-04-nacht-das-urteil-der-sieben-siegel.md)
+- **Redigierte Fassung:** [content/edited/2026/12/2026-12-04-nacht-das-urteil-der-sieben-siegel.md](../edited/2026/12/2026-12-04-nacht-das-urteil-der-sieben-siegel.md)
+- **Veröffentlichungsstatus:** archiviert – Veröffentlichung ausstehend
+- **Deployment:** nicht verifiziert; keine Veröffentlichung behauptet.
