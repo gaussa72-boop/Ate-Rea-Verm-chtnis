@@ -44,3 +44,14 @@ Chronologischer Index der archivierten Beiträge.
 - **Redigierte Fassung:** [content/edited/2026/12/2026-12-05-morgen-das-erste-lichtsignal.md](../edited/2026/12/2026-12-05-morgen-das-erste-lichtsignal.md)
 - **Veröffentlichungsstatus:** archiviert – Veröffentlichung ausstehend
 - **Deployment:** nicht verifiziert; keine Veröffentlichung behauptet.
+
+
+## 2026-12-05 – Tagesband Teil II
+- **Titel:** Der Name im Zwischenraum
+- **Quellprojekt:** Ate-Rea-Chronik; Fortsetzung von „Das erste Lichtsignal“ (Teil I, 2026-12-05)
+- **Genre:** Fiktion – mythologisch-kosmischer Agententhriller
+- **Zielblog:** Ate Rea Vermächtnis; Cosmican Lux Syndicate – „Ate Rea – Spirituelle Chroniken“
+- **Rohfassung:** [content/raw/2026/12/2026-12-05-mittag-der-name-im-zwischenraum.md](../raw/2026/12/2026-12-05-mittag-der-name-im-zwischenraum.md)
+- **Redigierte Fassung:** [content/edited/2026/12/2026-12-05-mittag-der-name-im-zwischenraum.md](../edited/2026/12/2026-12-05-mittag-der-name-im-zwischenraum.md)
+- **Veröffentlichungsstatus:** archiviert – Veröffentlichung ausstehend
+- **Deployment:** nicht verifiziert; keine Veröffentlichung behauptet.
